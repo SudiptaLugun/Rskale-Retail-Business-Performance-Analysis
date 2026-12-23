@@ -72,3 +72,5 @@ Sudipta Lugun
 
 ![Product Performance](2.Product%20Performance.png.png)
 
+![Store and Geography Analysis](3.Store%20and%20Geography%20Analysis.png.png)
+
