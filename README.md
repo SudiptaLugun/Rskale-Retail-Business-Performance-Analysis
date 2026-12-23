@@ -66,3 +66,9 @@ The analysis highlights sales trends, product and category performance, geograph
 
 ## Author
 Sudipta Lugun
+
+## Dashboard Screenshots
+![Executive Overview](1.Executive%20Overview.png.png)
+
+![Product Performance](2.Product%20Performance.png.png)
+
