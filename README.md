@@ -74,3 +74,4 @@ Sudipta Lugun
 
 ![Store and Geography Analysis](3.Store%20and%20Geography%20Analysis.png.png)
 
+![Customer and Order Analysis](4.Customer%20and%20order%20Analysis.png.png)
