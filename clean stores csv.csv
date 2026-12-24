@@ -1,0 +1,11 @@
+﻿Store_ID,Store_Name,City,State,Region,Store_Type
+S01,Rskale Retail - Pune,Pune,Maharashtra,West,Flagship
+S02,Rskale Retail - Mumbai,Mumbai,Maharashtra,West,Flagship
+S03,Rskale Retail - Nagpur,Nagpur,Maharashtra,West,Mall
+S04,Rskale Retail - Bengaluru,Bengaluru,Karnataka,South,Flagship
+S05,Rskale Retail - Chennai,Chennai,Tamil Nadu,south,Mall
+S06,Rskale Retail - Hyderabad,Hyderabad,Telangana,South,Mall
+S07,Rskale Retail - Delhi,Delhi,Delhi,North,High Street
+S08,Rskale Retail - Jaipur,Jaipur,Rajasthan,North,Mall
+S09,Rskale Retail - Kolkata,Kolkata,West Bengal,East,Flagship
+S10,Rskale Retail - Lucknow,Lucknow,Uttar Pradesh,North,High Street

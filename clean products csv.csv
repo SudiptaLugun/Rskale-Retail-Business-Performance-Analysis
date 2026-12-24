@@ -1,0 +1,29 @@
+﻿Product_ID,Product_Name,Category,Subcategory,Unit_Cost,List_Price
+P1001,Wireless Mouse,Electronics,Core,403,950
+P1002,Bluetooth Speaker,Electronics,Core,868,2100
+P1003,USB-C Hub,electronics,Standard,558,1350
+P1004,Keyboard,Electronics,Premium,496,1500
+P1005,Power Bank,Electronics,Premium,,1750
+P1006,Headphones,Electronics,Premium,744,2350
+P1007,Mixer Grinder,Home & Kitchen,Core,1364,3500
+P1008,Water Bottle,Home & Kitchen,Core,155,not listed
+P1009,Cookware Set,Home & Kitchen,Accessory,806,2250
+P1010,Air Fryer,Home and kitchen ,Core,2170,5500
+P1011,Storage Box,Home & Kitchen,Core,111.6,415
+P1012,Electric Kettle,Home & Kitchen,Core,434,1250
+P1013,Backpack,Fashion,Premium,434,1450
+P1014,Running Shoes,Fashion,Premium,930,2850
+P1015,Cotton T-Shirt,Fashion,Core,155,575
+P1016,Denim Jeans,Fashion,Premium,558,1650
+P1017,Wallet,Fashion,Accessory,186,750
+P1018,Jacket,Fashion,Premium,806,2650
+P1019,Face Wash,Beauty & Personal Care,Accessory,74.4,285
+P1020,Hair Dryer,Beauty & Personal Care,Standard,558,1700
+P1021,Skincare Kit,Beauty & Personal Care,Core,403,1425
+P1022,Trimmer,Beauty & Personal Care,Premium,434,1350
+P1023,Sunscreen,Beauty & Personal Care,Accessory,111.6,440
+P1024,Notebook Pack,Office Supplies,Standard,49.6,190
+P1025,Desk Organizer,Office Supplies,Standard,155,550
+P1026,Monitor Stand,Office Supplies,Premium,310,1050
+P1027,Pen Set,Office Supplies,Premium,37.2,155
+P1028,Office Chair,Office Supplies,Standard,2170,6250

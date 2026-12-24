@@ -1,0 +1,400 @@
+﻿Customer_ID,Customer_Name,Email,Phone,City,State,Customer_Segment,Signup_Date
+C0001,Ananya Gupta,customer1@example.com,9184611066,Jaipur,Rajasthan,Premium,29-04-2025
+C0002,Sara Singh,customer2@example.com,9306468299,Lucknow,Uttar Pradesh,New,16-02-2023
+C0003,Aditi Verma,customer3@example.com,9349957310,Bengaluru,Karnataka,New,25-01-2024
+C0004,Aditya Mehta,customer4@example.com,9995619255,Chennai,Tamil Nadu,Premium,16-06-2023
+C0005,Sara Iyer,customer5@example.com,9819595113,Hyderabad,Telangana,Premium,19-12-2024
+C0006,Meera Nair,customer6@example.com,9882893941,Pune,Maharashtra,Regular,17-06-2023
+C0007,Dev Das,customer7@example.com,9787194506,Jaipur,Rajasthan,Regular,02-12-2024
+C0008,Ishita Iyer,customer8@example.com,9982403818,Hyderabad,Telangana,New,04-04-2025
+C0009,Dev Das,customer9@example.com,9171069472,Hyderabad,Telangana,Regular,24-07-2025
+C0010,Rohan Iyer,customer10@example.com,9803771909,Lucknow,Uttar Pradesh,Corporate,10-02-2024
+C0011,Vivaan Das,customer11@example.com,9249926919,Jaipur,Rajasthan,Regular,01-02-2025
+C0012,Reyansh Roy,customer12@example.com,9727694430,Kolkata,West Bengal,Corporate,08-07-2025
+C0013,Dev Reddy,customer13@example.com,9335493870,Lucknow,Uttar Pradesh,Regular,05-06-2024
+C0014,Kabir Sharma,customer14@example.com,9217734861,Jaipur,Rajasthan,Regular,04-10-2024
+C0015,Kiara Singh,customer15@example.com,9168212356,Nagpur,Maharashtra,Corporate,26-01-2024
+C0016,Aditya Nair,customer16@example.com,9369953851,Lucknow,Uttar Pradesh,New,27-11-2024
+C0017,Reyansh Mehta,customer17@example.com,9465260635,Mumbai,Maharashtra,New,28-10-2023
+C0018,Meera Khan,customer17(at)example.com,9103484630,Delhi,Delhi,Premium,27-05-2024
+C0019,Ananya Mehta,customer19@example.com,9420452650,Nagpur,Maharashtra,Regular,06-06-2023
+C0020,Meera Nair,customer20@example.com,9936043811,Hyderabad,Telangana,New,05-09-2024
+C0021,Nisha Sharma,customer21@example.com,9220117054,Hyderabad,Telangana,Premium,18-06-2025
+C0022,Diya Sharma,customer22@example.com,9358633898,Chennai,Tamil Nadu,New,29-03-2023
+C0023,Kabir Nair,customer23@example.com,9922308461,Jaipur,Rajasthan,Regular,12-05-2023
+C0024,Meera Das,customer24@example.com,9666585408,Jaipur,Rajasthan,Corporate,05-08-2023
+C0025,Arjun Roy,customer25@example.com,9434702822,Kolkata,West Bengal,Corporate,18-11-2024
+C0026,Aditya Nair,customer26@example.com,9584779555,Hyderabad,Telangana,New,11-09-2023
+C0027,Kabir Reddy,customer27@example.com,9122585366,Bengaluru,Karnataka,Regular,25-08-2024
+C0028,Aarav Verma,customer28@example.com,9860038427,Bengaluru,Karnataka,New,23-08-2023
+C0029,Ishita Reddy,customer29@example.com,9176082500,Mumbai,Maharashtra,Regular,13-10-2023
+C0030,Arjun Nair,customer30@example.com,12345,Jaipur,Rajasthan,Corporate,06-09-2023
+C0031,Kiara Iyer,customer31@example.com,9201281557,Bangaluru,Rajasthan,New,05-11-2024
+C0032,Sara Gupta,customer32@example.com,9541417711,Delhi,Delhi,Corporate,03-06-2025
+C0033,Ananya Sharma,customer33@example.com,9532311310,Pune,Maharashtra,Premium,30-03-2025
+C0034,Diya Iyer,customer34@example.com,9304235259,Mumbai,Maharashtra,Corporate,24-05-2023
+C0035,Meera Das,customer35@example.com,9596743109,Delhi,Delhi,Regular,14-06-2025
+C0036,Aditya Nair,customer36@example.com,9205128697,Mumbai,Maharashtra,New,29-10-2024
+C0037,Aarav Verma,customer37@example.com,9909134796,Kolkata,West Bengal,Regular,20-06-2023
+C0038,Nisha Khan,customer38@example.com,9329509408,Delhi,Delhi,Corporate,13-07-2025
+C0039,Meera Gupta,customer39@example.com,9102314313,Pune,Maharashtra,Corporate,29-09-2023
+C0040,Aditi Gupta,customer40@example.com,9847959430,Jaipur,Rajasthan,Corporate,08-06-2023
+C0041,Aditi Iyer,customer41@example.com,9162795957,Bengaluru,Karnataka,New,04-02-2025
+C0042,Ishita Sharma,customer42@example.com,9727255918,Hyderabad,Telangana,Corporate,29-05-2024
+C0043,Meera Sharma,customer43@example.com,9645276696,Kolkata,West Bengal,New,21-05-2025
+C0044,Kabir Singh,customer44@example.com,9172972420,Nagpur,Maharashtra,Regular,18-02-2024
+C0045,Diya Singh,customer45@example.com,9738360085,Mumbai,Maharashtra,New,26-09-2024
+C0046,Kiara Mehta,customer46@example.com,9726713347,Mumbai,Maharashtra,Premium,25-09-2023
+C0047,Rohan Iyer,customer47@example.com,9385201412,Bengaluru,Karnataka,Corporate,15-05-2023
+C0048,Aditya Reddy,customer48@example.com,9907308348,Chennai,Tamil Nadu,New,10-01-2023
+C0050,Vivaan Reddy,customer50@example.com,9173864104,Chennai,Tamil Nadu,Regular,14-01-2024
+C0051,Meera Khan,customer51@example.com,9995226828,Chennai,Tamil Nadu,Premium,18-09-2024
+C0052,Aarav Mehta,customer52@example.com,9977358886,Kolkata,West Bengal,premium ,10-11-2024
+C0053,Vivaan Das,customer53@example.com,9223940587,Mumbai,Maharashtra,New,30-01-2025
+C0054,Vivaan Das,customer54@example.com,9402533494,Kolkata,West Bengal,Regular,04-01-2025
+C0055,Arjun Mehta,customer55@example.com,9781007818,Hyderabad,Telangana,Premium,01-06-2024
+C0056,Reyansh Sharma,customer56@example.com,9199104722,Jaipur,Rajasthan,Corporate,29-04-2025
+C0057,Ishita Sharma,customer57@example.com,9458153605,Chennai,Tamil Nadu,Regular,14-10-2024
+C0058,Meera Roy,customer58@example.com,9574417266,Chennai,Tamil Nadu,Corporate,28-07-2024
+C0059,Ananya Verma,customer59@example.com,9841976666,Pune,Maharashtra,Regular,12-07-2024
+C0060,Sara Singh,customer60@example.com,9693269304,Pune,Maharashtra,Regular,16-03-2024
+C0061,Ishita Das,customer61@example.com,9491541578,Nagpur,Maharashtra,New,09-07-2025
+C0062,Arjun Mehta,customer62@example.com,9367930513,Hyderabad,Telangana,New,29-12-2023
+C0063,Kiara Singh,customer63@example.com,9904745462,Kolkata,West Bengal,Regular,05-08-2025
+C0064,Meera Patel,customer64@example.com,9542697755,Bengaluru,Karnataka,New,03-07-2023
+C0065,Kiara Mehta,customer65@example.com,9889262019,Hyderabad,Telangana,Regular,01-10-2023
+C0066,Ananya Gupta,customer66@example.com,9141580226,Nagpur,Maharashtra,Corporate,16-08-2023
+C0067,Aditya Reddy,customer67@example.com,9427696198,Bengaluru,Karnataka,Regular,17-08-2023
+C0068,Arjun Gupta,customer68@example.com,9452468587,Pune,Maharashtra,Premium,04-06-2025
+C0069,Reyansh Reddy,customer69@example.com,9788785773,Mumbai,Maharashtra,Corporate,26-11-2024
+C0070,Rohan Sharma,customer70@example.com,9223847257,Kolkata,West Bengal,Premium,02-07-2023
+C0071,Reyansh Sharma,customer71@example.com,9216396351,Lucknow,Uttar Pradesh,Corporate,20-12-2023
+C0072,Kiara Singh,customer72@example.com,9649136331,Hyderabad,Telangana,New,30-01-2024
+C0073,Arjun Das,customer73@example.com,9147659674,Lucknow,Uttar Pradesh,Corporate,02-01-2023
+C0074,Arjun Reddy,customer74@example.com,9563102056,Kolkata,West Bengal,New,11-11-2024
+C0075,Rohan Mehta,customer75@example.com,9233815413,Hyderabad,Telangana,Premium,03-06-2024
+C0076,Kiara Reddy,customer76@example.com,9532074125,Chennai,Tamil Nadu,Premium,21-07-2024
+C0077,Arjun Gupta,customer77@example.com,9813962536,Nagpur,Maharashtra,Corporate,24-11-2024
+C0078,Aditi Gupta,customer78@example.com,9688343096,Nagpur,Maharashtra,New,08-11-2023
+C0079,Arjun Gupta,customer79@example.com,9943702118,Chennai,Tamil Nadu,Premium,21-04-2024
+C0080,Aditya Mehta,customer80@example.com,9329460134,Jaipur,Rajasthan,Corporate,23-03-2025
+C0081,Kabir Das,customer81@example.com,9653462378,Nagpur,Maharashtra,Premium,06-04-2023
+C0082,Aditi Iyer,customer82@example.com,9966040317,Bengaluru,Karnataka,Regular,31-05-2023
+C0083,Ishita Iyer,customer83@example.com,9610173760,Pune,Maharashtra,New,11-04-2024
+C0084,Arjun Roy,customer84@example.com,9847704681,Delhi,Delhi,Corporate,21-05-2024
+C0085,Diya Patel,customer85@example.com,9804436922,Delhi,Delhi,New,03-07-2025
+C0086,Kiara Iyer,customer86@example.com,9288856883,Mumbai,Maharashtra,Corporate,21-02-2023
+C0087,Diya Verma,customer87@example.com,9590122159,Kolkata,West Bengal,Regular,31-03-2025
+C0088,Rohan Khan,customer88@example.com,9757830420,Jaipur,Rajasthan,Corporate,30-04-2025
+C0089,Aditya Patel,customer89@example.com,9898493949,Kolkata,West Bengal,Corporate,05-04-2024
+C0090,Diya Mehta,customer90@example.com,9397760792,Chennai,Tamil Nadu,Corporate,03-10-2024
+C0091,Reyansh Khan,customer91@example.com,9183197117,Bengaluru,Karnataka,Premium,29-08-2023
+C0092,Rohan Reddy,customer92@example.com,9679984033,Chennai,Tamil Nadu,New,22-05-2023
+C0093,Diya Gupta,customer93@example.com,9845122940,Nagpur,Maharashtra,Regular,24-12-2024
+C0094,Kabir Gupta,customer94@example.com,9537656494,Bengaluru,Karnataka,Premium,09-07-2024
+C0095,Kiara Sharma,customer95@example.com,9322086735,Jaipur,Rajasthan,Corporate,03-02-2024
+C0096,Aarav Singh,customer96@example.com,9508431021,Lucknow,Uttar Pradesh,Corporate,07-01-2023
+C0097,Aditi Gupta,customer97@example.com,9997356828,Hyderabad,Telangana,Corporate,05-07-2024
+C0098,Diya Khan,customer98@example.com,9335602191,Kolkata,West Bengal,Premium,22-03-2024
+C0099,Aarav Gupta,customer99@example.com,9460916347,Jaipur,Rajasthan,Corporate,11-01-2025
+C0100,Aditya Patel,customer100@example.com,9768143326,Nagpur,Maharashtra,New,17-07-2025
+C0101,Aarav Verma,customer101@example.com,9790147183,Mumbai,Delhi,Corporate,19-05-2023
+C0102,Meera Sharma,customer102@example.com,9379340713,Jaipur,Rajasthan,Corporate,02-12-2023
+C0103,Aditya Reddy,customer103@example.com,9462388455,Bengaluru,Karnataka,Corporate,12-10-2023
+C0104,Reyansh Verma,customer104@example.com,9604988121,Delhi,Delhi,New,06-02-2025
+C0105,Ishita Reddy,customer105@example.com,9340756713,Kolkata,West Bengal,New,10-03-2025
+C0106,Aarav Iyer,customer106@example.com,9314061901,Pune,Maharashtra,New,28-09-2024
+C0107,Diya Patel,customer107@example.com,9608482316,Nagpur,Maharashtra,New,31-07-2024
+C0108,Aditya Roy,customer108@example.com,9375139575,Bengaluru,Karnataka,Premium,21-06-2023
+C0109,Ananya Patel,customer109@example.com,9433975497,Lucknow,Uttar Pradesh,New,15-08-2024
+C0110,Aditi Singh,customer110@example.com,9827296111,Pune,Maharashtra,Corporate,11-02-2024
+C0111,Kabir Singh,customer111@example.com,9841541582,Bengaluru,Karnataka,Regular,15-04-2023
+C0112,Ananya Singh,customer112@example.com,9940348305,Chennai,Tamil Nadu,New,22-12-2023
+C0113,Kiara Mehta,customer113@example.com,9497897455,Kolkata,West Bengal,New,02-06-2024
+C0114,Aarav Gupta,customer114@example.com,9982971099,Hyderabad,Telangana,Corporate,19-04-2023
+C0115,Sara Mehta,customer115@example.com,9989817696,Delhi,Delhi,Corporate,25-12-2024
+C0116,Kiara Patel,customer116@example.com,9887906704,Nagpur,Maharashtra,Premium,22-09-2024
+C0117,Nisha Khan,customer117@example.com,9567694547,Kolkata,West Bengal,Premium,27-11-2023
+C0118,Kabir Das,customer118@example.com,9584044963,Bengaluru,Karnataka,Regular,07-02-2025
+C0119,Dev Reddy,customer119@example.com,9130816384,Jaipur,Rajasthan,Corporate,21-05-2025
+C0120,Meera Khan,customer120@example.com,9327761953,Hyderabad,Telangana,Premium,27-03-2025
+C0121,Rohan Das,customer121@example.com,9740116562,Chennai,Tamil Nadu,Premium,23-07-2024
+C0122,Arjun Verma,customer122@example.com,9359154084,Pune,Maharashtra,Corporate,15-05-2024
+C0123,Diya Roy,customer123@example.com,9611201082,Kolkata,West Bengal,Corporate,03-04-2024
+C0124,Kabir Das,customer124@example.com,9337937327,Pune,Maharashtra,Corporate,09-12-2024
+C0125,Aditi Mehta,customer125@example.com,9724440558,Bengaluru,Karnataka,Premium,29-04-2024
+C0126,Sara Gupta,customer126@example.com,9900942073,Kolkata,West Bengal,Premium,27-12-2023
+C0127,Reyansh Das,customer127@example.com,9369942642,Jaipur,Rajasthan,Regular,04-05-2023
+C0128,Rohan Verma,customer128@example.com,9897662466,Bengaluru,Karnataka,Regular,16-07-2023
+C0129,Nisha Das,customer129@example.com,9878017216,Bengaluru,Karnataka,Premium,13-04-2023
+C0130,Aditi Iyer,customer130@example.com,9487493096,Bengaluru,Karnataka,Regular,06-11-2023
+C0131,Vivaan Das,customer131@example.com,9148872110,Pune,Maharashtra,New,20-07-2024
+C0132,Vivaan Mehta,customer132@example.com,9908304440,Chennai,Tamil Nadu,Corporate,16-04-2023
+C0133,Aditi Khan,customer133@example.com,9614015466,Pune,Maharashtra,Corporate,15-12-2023
+C0134,Ishita Das,customer134@example.com,9612957813,Nagpur,Maharashtra,New,21-04-2025
+C0135,Dev Khan,customer135@example.com,9179545125,Mumbai,Maharashtra,New,05-06-2023
+C0136,Aditi Verma,customer136@example.com,9366493008,Nagpur,Maharashtra,New,25-07-2024
+C0137,Diya Nair,customer137@example.com,9508427798,Delhi,Delhi,Corporate,19-07-2025
+C0138,Aditi Singh,customer138@example.com,9560452529,Jaipur,Rajasthan,Premium,05-08-2024
+C0139,Ishita Singh,customer139@example.com,9894664845,Lucknow,Uttar Pradesh,New,20-02-2025
+C0140,Arjun Das,customer140@example.com,9809129316,Bengaluru,Karnataka,New,10-06-2023
+C0141,Meera Nair,customer141@example.com,9180600295,Bengaluru,Karnataka,Regular,03-01-2023
+C0142,Aditya Roy,customer142@example.com,9737599912,Delhi,Delhi,Corporate,26-10-2023
+C0143,Diya Das,customer143@example.com,9859088046,Pune,Maharashtra,Premium,20-12-2024
+C0144,Kabir Mehta,customer144@example.com,9350636897,Jaipur,Rajasthan,Premium,17-03-2025
+C0145,Arjun Gupta,customer145@example.com,9223240112,Lucknow,Uttar Pradesh,Regular,25-10-2024
+C0146,Reyansh Patel,customer146@example.com,9176675731,Nagpur,Maharashtra,New,19-06-2023
+C0147,Aditi Khan,customer147@example.com,9233523720,Chennai,Tamil Nadu,Corporate,06-12-2024
+C0148,Dev Das,customer148@example.com,9637377910,Chennai,Tamil Nadu,Corporate,24-03-2024
+C0149,Ishita Gupta,customer149@example.com,9888699799,Mumbai,Maharashtra,Premium,10-09-2024
+C0150,Aarav Verma,customer150@example.com,9345805719,Chennai,Tamil Nadu,New,22-02-2025
+C0151,Ishita Patel,customer151@example.com,9605196410,Chennai,Tamil Nadu,Corporate,27-07-2025
+C0152,Meera Singh,customer152@example.com,9568027936,Chennai,Tamil Nadu,Corporate,04-04-2023
+C0153,Sara Gupta,customer153@example.com,9457887167,Jaipur,Rajasthan,Premium,17-11-2024
+C0154,Meera Reddy,customer154@example.com,9542000551,Mumbai,Maharashtra,Corporate,23-10-2023
+C0155,Ishita Khan,customer155@example.com,9194553481,Delhi,Delhi,Premium,16-09-2023
+C0156,Ananya Gupta,customer156@example.com,9652543518,Hyderabad,Telangana,New,04-11-2024
+C0157,Aditya Gupta,customer157@example.com,9158201193,Kolkata,West Bengal,Regular,14-06-2024
+C0158,Nisha Mehta,customer158@example.com,9574637858,Hyderabad,Telangana,New,28-07-2023
+C0159,Vivaan Das,customer159@example.com,9570423569,Chennai,Tamil Nadu,Corporate,05-05-2023
+C0160,Diya Roy,customer160@example.com,9270057261,Pune,Maharashtra,Premium,18-07-2024
+C0161,Kiara Verma,customer161@example.com,9341270488,Pune,Maharashtra,New,17-04-2024
+C0162,Vivaan Khan,customer162@example.com,9869446962,Mumbai,Maharashtra,Premium,05-06-2024
+C0163,Kiara Khan,customer163@example.com,9607042130,Chennai,Tamil Nadu,Regular,12-04-2024
+C0164,Vivaan Gupta,customer164@example.com,9304666325,Kolkata,West Bengal,Regular,03-06-2025
+C0165,Reyansh Gupta,customer165@example.com,9464938258,Mumbai,Maharashtra,Premium,20-04-2025
+C0166,Aditi Roy,customer166@example.com,9420571903,Pune,Maharashtra,Corporate,05-06-2025
+C0167,Aditya Nair,customer167@example.com,9620057604,Nagpur,Maharashtra,Premium,07-12-2023
+C0168,Dev Khan,customer168@example.com,9445505799,Kolkata,West Bengal,Regular,15-12-2024
+C0169,Dev Iyer,customer169@example.com,9932734539,Bengaluru,Karnataka,Corporate,14-02-2023
+C0170,Nisha Roy,customer170@example.com,9971243675,Hyderabad,Telangana,Corporate,31-01-2024
+C0171,Nisha Sharma,customer171@example.com,9235555899,Nagpur,Maharashtra,Premium,09-06-2025
+C0172,Aditya Verma,customer172@example.com,9664735673,Mumbai,Maharashtra,Corporate,16-01-2023
+C0173,Kiara Mehta,customer173@example.com,9265744099,Nagpur,Maharashtra,New,25-04-2024
+C0174,Rohan Singh,customer174@example.com,9843785903,Chennai,Tamil Nadu,Corporate,27-10-2024
+C0175,Rohan Mehta,customer175@example.com,9672972597,Mumbai,Maharashtra,Corporate,21-11-2023
+C0176,Ishita Singh,customer176@example.com,9173466219,Jaipur,Rajasthan,Regular,08-10-2024
+C0177,Diya Roy,customer177@example.com,9197044071,Chennai,Tamil Nadu,Corporate,11-04-2023
+C0178,Aditya Patel,customer178@example.com,9845178074,Mumbai,Maharashtra,Premium,14-07-2025
+C0179,Ishita Reddy,customer179@example.com,9954852540,Pune,Maharashtra,New,28-10-2023
+C0180,Sara Gupta,customer180@example.com,9256304376,Hyderabad,Telangana,Regular,27-06-2024
+C0181,Meera Patel,customer181@example.com,9287979290,Delhi,Delhi,New,16-09-2024
+C0182,Diya Khan,customer182@example.com,9726160204,Delhi,Delhi,Regular,26-08-2023
+C0183,Reyansh Khan,customer183@example.com,9374154962,Jaipur,Rajasthan,New,09-07-2025
+C0184,Aditi Mehta,customer184@example.com,9686905284,Jaipur,Rajasthan,Regular,17-03-2023
+C0185,Sara Singh,customer185@example.com,9421214426,Jaipur,Rajasthan,Corporate,07-12-2024
+C0186,Aditya Das,customer186@example.com,9313907621,Chennai,Tamil Nadu,Corporate,23-05-2025
+C0187,Ananya Iyer,customer187@example.com,9509486794,Jaipur,Rajasthan,Premium,11-08-2024
+C0188,Aditi Sharma,customer188@example.com,9991246046,Chennai,Tamil Nadu,Corporate,09-10-2023
+C0189,Ishita Singh,customer189@example.com,9900122509,Pune,Maharashtra,Corporate,02-05-2025
+C0190,Diya Singh,customer190@example.com,9961067882,Chennai,Tamil Nadu,Premium,13-08-2023
+C0191,Reyansh Mehta,customer191@example.com,9911294971,Bengaluru,Karnataka,Regular,05-10-2024
+C0192,Ishita Das,customer192@example.com,9946764061,Mumbai,Maharashtra,Corporate,04-02-2023
+C0193,Sara Roy,customer193@example.com,9241102355,Lucknow,Uttar Pradesh,New,20-07-2025
+C0194,Rohan Roy,customer194@example.com,9546143048,Chennai,Tamil Nadu,Regular,25-07-2023
+C0195,Sara Nair,customer195@example.com,9638798023,Nagpur,Maharashtra,Premium,30-04-2025
+C0196,Reyansh Khan,customer196@example.com,9965960427,Nagpur,Maharashtra,Premium,03-02-2025
+C0197,Ananya Khan,customer197@example.com,9180852074,Hyderabad,Telangana,Regular,11-02-2025
+C0198,Dev Nair,customer198@example.com,9492747974,Bengaluru,Karnataka,New,20-03-2025
+C0199,Aarav Das,customer199@example.com,9676140134,Delhi,Delhi,New,10-04-2024
+C0200,Reyansh Singh,customer200@example.com,9509123009,Hyderabad,Telangana,Premium,21-04-2023
+C0201,Nisha Sharma,customer201@example.com,9765233376,Bengaluru,Karnataka,Premium,26-07-2025
+C0202,Diya Mehta,customer202@example.com,9167878777,Lucknow,Uttar Pradesh,Corporate,20-07-2025
+C0203,Kiara Verma,customer203@example.com,9250084428,Chennai,Tamil Nadu,New,08-02-2023
+C0204,Nisha Verma,customer204@example.com,9204359116,Chennai,Tamil Nadu,Regular,27-06-2025
+C0205,Vivaan Gupta,customer205@example.com,9587096273,Kolkata,West Bengal,Premium,17-11-2024
+C0206,Kiara Singh,customer206@example.com,9897005281,Kolkata,West Bengal,Regular,25-06-2025
+C0207,Ananya Khan,customer207@example.com,9761051532,Delhi,Delhi,Corporate,14-10-2023
+C0208,Sara Iyer,customer208@example.com,9576078963,Pune,Maharashtra,Corporate,30-08-2023
+C0209,Ananya Mehta,customer209@example.com,9494422907,Hyderabad,Telangana,Premium,04-03-2023
+C0210,Reyansh Iyer,customer210@example.com,9231167999,Delhi,Delhi,Corporate,04-04-2023
+C0211,Aarav Sharma,customer211@example.com,9944814262,Bengaluru,Karnataka,Premium,07-09-2023
+C0212,Arjun Verma,customer212@example.com,9991010113,Nagpur,Maharashtra,Regular,23-08-2024
+C0213,Diya Reddy,customer213@example.com,9931471931,Bengaluru,Karnataka,Regular,18-03-2025
+C0214,Aarav Das,customer214@example.com,9255357534,Lucknow,Uttar Pradesh,Regular,07-07-2024
+C0215,Meera Verma,customer215@example.com,9809805235,Chennai,Tamil Nadu,New,15-05-2023
+C0216,Sara Iyer,customer216@example.com,9732276010,Pune,Maharashtra,Premium,17-01-2023
+C0217,Reyansh Sharma,customer217@example.com,9236105947,Nagpur,Maharashtra,Corporate,22-06-2024
+C0218,Kabir Khan,customer218@example.com,9581331845,Mumbai,Maharashtra,Premium,09-06-2024
+C0219,Ananya Khan,customer219@example.com,9640992677,Lucknow,Uttar Pradesh,Regular,21-09-2024
+C0220,Aditi Khan,customer220@example.com,9790781796,Pune,Maharashtra,New,04-03-2023
+C0221,Dev Gupta,customer221@example.com,9836691577,Jaipur,Rajasthan,New,17-05-2024
+C0222,Kabir Verma,customer222@example.com,9445864933,Jaipur,Rajasthan,Regular,09-03-2023
+C0223,Reyansh Singh,customer223@example.com,9779760958,Nagpur,Maharashtra,Premium,26-01-2024
+C0224,Aditi Khan,customer224@example.com,9642831335,Lucknow,Uttar Pradesh,Corporate,12-04-2023
+C0225,Arjun Gupta,customer225@example.com,9584853393,Mumbai,Maharashtra,Regular,28-02-2024
+C0226,Aditya Gupta,customer226@example.com,9546665485,Hyderabad,Telangana,New,17-11-2023
+C0227,Rohan Mehta,customer227@example.com,9373685835,Delhi,Delhi,Premium,06-06-2023
+C0228,Kabir Verma,customer228@example.com,9993108266,Jaipur,Rajasthan,New,06-04-2023
+C0229,Ananya Roy,customer229@example.com,9893276164,Delhi,Delhi,Premium,11-04-2025
+C0230,Ishita Singh,customer230@example.com,9702998820,Nagpur,Maharashtra,Premium,17-11-2024
+C0231,Kiara Reddy,customer231@example.com,9814403943,Mumbai,Maharashtra,Corporate,07-06-2025
+C0232,Aditi Singh,customer232@example.com,9435489452,Pune,Maharashtra,Premium,17-04-2023
+C0233,Arjun Patel,customer233@example.com,9805165232,Lucknow,Uttar Pradesh,Corporate,18-08-2023
+C0234,Sara Nair,customer234@example.com,9494665673,Mumbai,Maharashtra,New,19-02-2025
+C0235,Diya Gupta,customer235@example.com,9702332331,Chennai,Tamil Nadu,New,15-09-2024
+C0236,Aarav Patel,customer236@example.com,9393421844,Chennai,Tamil Nadu,Premium,01-08-2025
+C0237,Sara Sharma,customer237@example.com,9294782734,Hyderabad,Telangana,Regular,02-08-2024
+C0238,Kabir Patel,customer238@example.com,9895609471,Delhi,Delhi,New,04-04-2023
+C0239,Arjun Gupta,customer239@example.com,9550791704,Kolkata,West Bengal,Corporate,16-12-2023
+C0240,Sara Das,customer240@example.com,9874807770,Nagpur,Maharashtra,Premium,06-03-2025
+C0241,Kabir Sharma,customer241@example.com,9267052653,Lucknow,Uttar Pradesh,Regular,11-02-2025
+C0242,Ishita Mehta,customer242@example.com,9187597497,Lucknow,Uttar Pradesh,Premium,29-03-2024
+C0243,Nisha Singh,customer243@example.com,9574641329,Delhi,Delhi,Corporate,07-10-2023
+C0244,Ananya Reddy,customer244@example.com,9561616250,Bengaluru,Karnataka,New,18-10-2023
+C0245,Nisha Nair,customer245@example.com,9816328133,Lucknow,Uttar Pradesh,Premium,16-02-2023
+C0246,Dev Singh,customer246@example.com,9158821683,Bengaluru,Karnataka,New,29-07-2023
+C0247,Arjun Patel,customer247@example.com,9920511515,Chennai,Tamil Nadu,Premium,24-10-2023
+C0248,Ananya Sharma,customer248@example.com,9634063428,Hyderabad,Telangana,Corporate,29-06-2023
+C0249,Dev Nair,customer249@example.com,9855561271,Nagpur,Maharashtra,Regular,27-05-2024
+C0250,Sara Verma,customer250@example.com,9526351920,Kolkata,West Bengal,New,22-03-2024
+C0251,Aditya Verma,customer251@example.com,9436146289,Pune,Maharashtra,Corporate,10-08-2024
+C0252,Kiara Das,customer252@example.com,9223666470,Delhi,Delhi,Corporate,22-01-2023
+C0253,Meera Singh,customer253@example.com,9594025283,Hyderabad,Telangana,Premium,01-04-2023
+C0254,Ananya Iyer,customer254@example.com,9567804106,Delhi,Delhi,Corporate,20-06-2024
+C0255,Dev Das,customer255@example.com,9900801837,Mumbai,Maharashtra,Premium,15-08-2023
+C0256,Meera Verma,customer256@example.com,9648127255,Hyderabad,Telangana,New,27-06-2024
+C0257,Arjun Reddy,customer257@example.com,9476990466,Kolkata,West Bengal,Regular,30-08-2023
+C0258,Vivaan Das,customer258@example.com,9311818984,Mumbai,Maharashtra,Regular,08-09-2024
+C0259,Kabir Patel,customer259@example.com,9929839316,Nagpur,Maharashtra,Corporate,20-04-2024
+C0260,Aditya Mehta,customer260@example.com,9706118438,Lucknow,Uttar Pradesh,Premium,03-06-2025
+C0261,Vivaan Khan,customer261@example.com,9173321814,Hyderabad,Telangana,Corporate,28-03-2024
+C0262,Reyansh Singh,customer262@example.com,9160314355,Chennai,Tamil Nadu,Premium,03-06-2024
+C0263,Aditi Khan,customer263@example.com,9585238820,Mumbai,Maharashtra,New,28-02-2023
+C0264,Aditi Verma,customer264@example.com,9792205349,Hyderabad,Telangana,New,21-09-2024
+C0265,Dev Khan,customer265@example.com,9723123952,Lucknow,Uttar Pradesh,New,05-04-2024
+C0266,Arjun Reddy,customer266@example.com,9749620068,Lucknow,Uttar Pradesh,Corporate,28-05-2024
+C0267,Ishita Khan,customer267@example.com,9211134294,Nagpur,Maharashtra,Premium,01-01-2025
+C0268,Meera Sharma,customer268@example.com,9366012797,Mumbai,Maharashtra,Corporate,25-03-2024
+C0269,Meera Reddy,customer269@example.com,9500346767,Kolkata,West Bengal,Premium,01-02-2024
+C0270,Rohan Mehta,customer270@example.com,9741975062,Delhi,Delhi,New,19-03-2025
+C0271,Kabir Reddy,customer271@example.com,9201474984,Hyderabad,Telangana,Corporate,18-10-2023
+C0272,Vivaan Reddy,customer272@example.com,9187512088,Chennai,Tamil Nadu,Regular,27-07-2025
+C0273,Aditi Mehta,customer273@example.com,9849987147,Hyderabad,Telangana,Corporate,13-05-2023
+C0274,Kabir Das,customer274@example.com,9700138002,Lucknow,Uttar Pradesh,Corporate,20-10-2024
+C0275,Vivaan Mehta,customer275@example.com,9854658900,Hyderabad,Telangana,New,23-10-2024
+C0276,Sara Sharma,customer276@example.com,9489336282,Delhi,Delhi,Premium,04-07-2023
+C0277,Rohan Khan,customer277@example.com,9306164050,Bengaluru,Karnataka,Regular,21-05-2023
+C0278,Kabir Das,customer278@example.com,9946237594,Nagpur,Maharashtra,New,03-06-2024
+C0279,Ishita Mehta,customer279@example.com,9461597989,Kolkata,West Bengal,Regular,03-09-2024
+C0280,Vivaan Patel,customer280@example.com,9294181873,Delhi,Delhi,Regular,08-01-2025
+C0281,Ishita Gupta,customer281@example.com,9491163514,Jaipur,Rajasthan,Regular,30-03-2024
+C0282,Aditi Roy,customer282@example.com,9941599226,Lucknow,Uttar Pradesh,Corporate,28-08-2023
+C0283,Diya Das,customer283@example.com,9968253265,Kolkata,West Bengal,Corporate,14-07-2025
+C0284,Sara Mehta,customer284@example.com,9712483158,Bengaluru,Karnataka,Corporate,17-04-2024
+C0285,Dev Nair,customer285@example.com,9666355637,Chennai,Tamil Nadu,Corporate,15-06-2023
+C0286,Vivaan Das,customer286@example.com,9156027635,Bengaluru,Karnataka,Corporate,14-06-2025
+C0287,Ananya Roy,customer287@example.com,9653953485,Hyderabad,Telangana,New,19-10-2023
+C0288,Meera Das,customer288@example.com,9582452834,Mumbai,Maharashtra,Regular,30-04-2025
+C0289,Kabir Iyer,customer289@example.com,9976928440,Delhi,Delhi,Corporate,24-06-2025
+C0290,Aarav Gupta,customer290@example.com,9157184151,Hyderabad,Telangana,Corporate,29-05-2024
+C0291,Diya Gupta,customer291@example.com,9187623171,Hyderabad,Telangana,Premium,18-08-2023
+C0292,Rohan Verma,customer292@example.com,9867407868,Pune,Maharashtra,Premium,21-03-2025
+C0293,Vivaan Sharma,customer293@example.com,9408034406,Nagpur,Maharashtra,Corporate,13-12-2024
+C0294,Nisha Khan,customer294@example.com,9760725160,Nagpur,Maharashtra,New,16-07-2025
+C0295,Aarav Das,customer295@example.com,9331557515,Mumbai,Maharashtra,Regular,15-07-2024
+C0296,Kiara Verma,customer296@example.com,9933409017,Lucknow,Uttar Pradesh,Premium,01-09-2023
+C0297,Ananya Sharma,customer297@example.com,9356022467,Chennai,Tamil Nadu,Corporate,16-10-2024
+C0298,Aditya Verma,customer298@example.com,9219032752,Lucknow,Uttar Pradesh,Corporate,03-09-2024
+C0299,Aarav Mehta,customer299@example.com,9653380476,Kolkata,West Bengal,Regular,05-01-2025
+C0300,Aditi Gupta,customer300@example.com,9101679695,Nagpur,Maharashtra,Premium,04-09-2023
+C0301,Kiara Patel,customer301@example.com,9813363254,Lucknow,Uttar Pradesh,New,20-06-2024
+C0302,Kabir Nair,customer302@example.com,9684203557,Hyderabad,Telangana,New,04-02-2024
+C0303,Ishita Mehta,customer303@example.com,9515410649,Jaipur,Rajasthan,Premium,17-09-2023
+C0304,Sara Verma,customer304@example.com,9470228863,Pune,Maharashtra,Regular,20-01-2025
+C0305,Rohan Patel,customer305@example.com,9147605080,Mumbai,Maharashtra,Premium,13-07-2024
+C0306,Meera Mehta,customer306@example.com,9598885034,Hyderabad,Telangana,Corporate,08-10-2024
+C0307,Vivaan Verma,customer307@example.com,9868847524,Nagpur,Maharashtra,Corporate,07-02-2023
+C0308,Arjun Sharma,customer308@example.com,9949447049,Chennai,Tamil Nadu,Regular,26-06-2025
+C0309,Rohan Das,customer309@example.com,9653388913,Pune,Maharashtra,Corporate,14-04-2025
+C0310,Nisha Das,customer310@example.com,9139321248,Kolkata,West Bengal,Regular,20-10-2023
+C0311,Ishita Mehta,customer311@example.com,9456401418,Hyderabad,Telangana,Premium,08-05-2023
+C0312,Kiara Gupta,customer312@example.com,9898120571,Hyderabad,Telangana,Corporate,05-07-2025
+C0313,Rohan Patel,customer313@example.com,9632794158,Delhi,Delhi,Corporate,12-01-2024
+C0314,Reyansh Verma,customer314@example.com,9880697625,Kolkata,West Bengal,Corporate,22-03-2023
+C0315,Meera Nair,customer315@example.com,9415429295,Delhi,Delhi,Premium,16-04-2023
+C0316,Rohan Mehta,customer316@example.com,9417440983,Mumbai,Maharashtra,Premium,01-04-2024
+C0317,Kiara Patel,customer317@example.com,9840629322,Lucknow,Uttar Pradesh,Corporate,26-12-2023
+C0318,Ishita Roy,customer318@example.com,9478557676,Jaipur,Rajasthan,Corporate,09-10-2023
+C0319,Kabir Mehta,customer319@example.com,9784523874,Pune,Maharashtra,Corporate,08-01-2024
+C0320,Meera Sharma,customer320@example.com,9253308283,Kolkata,West Bengal,Corporate,05-02-2023
+C0321,Kabir Iyer,customer321@example.com,9935924516,Nagpur,Maharashtra,Premium,06-01-2024
+C0322,Ishita Singh,customer322@example.com,9264752975,Delhi,Delhi,Corporate,15-01-2024
+C0323,Aditya Verma,customer323@example.com,9716243819,Hyderabad,Telangana,Regular,26-06-2024
+C0324,Dev Reddy,customer324@example.com,9797460535,Hyderabad,Telangana,Premium,13-09-2023
+C0325,Aarav Roy,customer325@example.com,9299767568,Mumbai,Maharashtra,Corporate,14-06-2024
+C0326,Ananya Das,customer326@example.com,9932111777,Delhi,Delhi,Premium,21-12-2024
+C0327,Arjun Singh,customer327@example.com,9406635834,Jaipur,Rajasthan,Corporate,24-07-2023
+C0328,Vivaan Verma,customer328@example.com,9585377142,Mumbai,Maharashtra,Regular,09-07-2025
+C0329,Kabir Mehta,customer329@example.com,9443154754,Jaipur,Rajasthan,Premium,27-12-2024
+C0330,Aditi Das,customer330@example.com,9269119969,Mumbai,Maharashtra,Regular,23-03-2025
+C0331,Diya Verma,customer331@example.com,9315801027,Hyderabad,Telangana,Regular,31-08-2023
+C0332,Aarav Reddy,customer332@example.com,9694875990,Jaipur,Rajasthan,Premium,23-04-2024
+C0333,Vivaan Singh,customer333@example.com,9192573170,Kolkata,West Bengal,New,13-11-2023
+C0334,Nisha Nair,customer334@example.com,9541087900,Delhi,Delhi,Corporate,23-04-2025
+C0335,Kabir Patel,customer335@example.com,9440405868,Lucknow,Uttar Pradesh,New,05-04-2024
+C0336,Sara Patel,customer336@example.com,9990189659,Jaipur,Rajasthan,Regular,25-02-2025
+C0337,Kiara Nair,customer337@example.com,9159499094,Nagpur,Maharashtra,New,14-06-2024
+C0338,Aditi Patel,customer338@example.com,9273910700,Nagpur,Maharashtra,Premium,27-12-2024
+C0339,Sara Nair,customer339@example.com,9404994549,Bengaluru,Karnataka,New,14-09-2023
+C0340,Reyansh Patel,customer340@example.com,9771112648,Bengaluru,Karnataka,Premium,21-09-2024
+C0341,Kabir Nair,customer341@example.com,9788255012,Kolkata,West Bengal,Regular,29-08-2024
+C0342,Vivaan Patel,customer342@example.com,9807309035,Lucknow,Uttar Pradesh,Premium,12-05-2025
+C0343,Ishita Sharma,customer343@example.com,9187212377,Lucknow,Uttar Pradesh,New,18-10-2024
+C0344,Reyansh Mehta,customer344@example.com,9326353775,Lucknow,Uttar Pradesh,Corporate,24-09-2024
+C0345,Nisha Mehta,customer345@example.com,9685809361,Pune,Maharashtra,Premium,19-10-2024
+C0346,Nisha Iyer,customer346@example.com,9964027324,Chennai,Tamil Nadu,Corporate,01-11-2023
+C0347,Kabir Roy,customer347@example.com,9164331134,Jaipur,Rajasthan,Regular,26-03-2024
+C0348,Nisha Khan,customer348@example.com,9319068042,Delhi,Delhi,Premium,13-09-2024
+C0349,Rohan Roy,customer349@example.com,9442863363,Nagpur,Maharashtra,Premium,13-02-2024
+C0350,Sara Nair,customer350@example.com,9703068400,Nagpur,Maharashtra,New,23-11-2023
+C0351,Aditya Verma,customer351@example.com,9387195524,Bengaluru,Karnataka,Corporate,11-09-2023
+C0352,Ananya Sharma,customer352@example.com,9411612760,Nagpur,Maharashtra,Corporate,03-06-2025
+C0353,Kiara Iyer,customer353@example.com,9271476207,Lucknow,Uttar Pradesh,Premium,14-08-2024
+C0354,Arjun Patel,customer354@example.com,9635008544,Hyderabad,Telangana,Corporate,25-05-2024
+C0355,Nisha Sharma,customer355@example.com,9196689473,Chennai,Tamil Nadu,Corporate,01-06-2024
+C0356,Diya Iyer,customer356@example.com,9726360971,Jaipur,Rajasthan,Premium,19-02-2023
+C0357,Aditi Khan,customer357@example.com,9741580895,Pune,Maharashtra,Corporate,20-10-2023
+C0358,Aarav Verma,customer358@example.com,9562705171,Kolkata,West Bengal,Regular,22-06-2025
+C0359,Sara Gupta,customer359@example.com,9492922240,Chennai,Tamil Nadu,New,15-02-2024
+C0360,Arjun Reddy,customer360@example.com,9694018597,Pune,Maharashtra,Premium,17-03-2023
+C0361,Aditya Nair,customer361@example.com,9400347789,Delhi,Delhi,New,12-05-2023
+C0362,Dev Reddy,customer362@example.com,9953514394,Mumbai,Maharashtra,Premium,25-07-2024
+C0363,Vivaan Iyer,customer363@example.com,9746889670,Hyderabad,Telangana,Corporate,27-05-2024
+C0364,Ishita Sharma,customer364@example.com,9247141682,Pune,Maharashtra,Premium,03-04-2025
+C0365,Aditya Patel,customer365@example.com,9750967273,Jaipur,Rajasthan,Regular,02-12-2023
+C0366,Rohan Patel,customer366@example.com,9521931770,Lucknow,Uttar Pradesh,Premium,30-08-2024
+C0367,Nisha Roy,customer367@example.com,9704435323,Hyderabad,Telangana,Premium,01-05-2024
+C0368,Sara Reddy,customer368@example.com,9823494111,Pune,Maharashtra,New,02-03-2024
+C0369,Aditi Roy,customer369@example.com,9838781242,Lucknow,Uttar Pradesh,New,03-09-2024
+C0370,Reyansh Mehta,customer370@example.com,9940636753,Jaipur,Rajasthan,Regular,08-01-2025
+C0371,Nisha Patel,customer371@example.com,9662890182,Pune,Maharashtra,Corporate,01-06-2023
+C0372,Ishita Singh,customer372@example.com,9852178601,Bengaluru,Karnataka,New,15-07-2023
+C0373,Aditya Reddy,customer373@example.com,9549661921,Pune,Maharashtra,Regular,27-02-2024
+C0374,Kiara Nair,customer374@example.com,9932120169,Bengaluru,Karnataka,Corporate,12-06-2025
+C0375,Vivaan Nair,customer375@example.com,9322631460,Pune,Maharashtra,Premium,09-11-2024
+C0376,Dev Reddy,customer376@example.com,9285953213,Jaipur,Rajasthan,Corporate,23-07-2025
+C0377,Rohan Nair,customer377@example.com,9480412754,Kolkata,West Bengal,Premium,16-09-2024
+C0378,Arjun Iyer,customer378@example.com,9399580835,Jaipur,Rajasthan,Premium,19-08-2023
+C0379,Aditi Roy,customer379@example.com,9322562836,Chennai,Tamil Nadu,Corporate,21-11-2023
+C0380,Sara Nair,customer380@example.com,9954059995,Jaipur,Rajasthan,Premium,22-10-2023
+C0381,Dev Gupta,customer381@example.com,9978726109,Mumbai,Maharashtra,Premium,02-03-2025
+C0382,Aditi Sharma,customer382@example.com,9408840720,Nagpur,Maharashtra,New,21-12-2023
+C0383,Reyansh Roy,customer383@example.com,9614407444,Jaipur,Rajasthan,Regular,26-07-2023
+C0384,Reyansh Nair,customer384@example.com,9847508242,Kolkata,West Bengal,Premium,21-05-2023
+C0385,Diya Iyer,customer385@example.com,9154508960,Mumbai,Maharashtra,Regular,15-10-2024
+C0386,Ishita Verma,customer386@example.com,9543778963,Bengaluru,Karnataka,Premium,04-01-2025
+C0387,Ananya Mehta,customer387@example.com,9927603754,Jaipur,Rajasthan,Regular,06-01-2023
+C0388,Meera Gupta,customer388@example.com,9801038300,Kolkata,West Bengal,Corporate,03-05-2024
+C0389,Aditi Reddy,customer389@example.com,9406462391,Bengaluru,Karnataka,New,18-07-2025
+C0390,Diya Nair,customer390@example.com,9893158610,Mumbai,Maharashtra,New,24-07-2025
+C0391,Kiara Patel,customer391@example.com,9139019611,Nagpur,Maharashtra,Corporate,17-03-2025
+C0392,Meera Roy,customer392@example.com,9410812797,Jaipur,Rajasthan,New,10-01-2023
+C0393,Ananya Reddy,customer393@example.com,9405545745,Chennai,Tamil Nadu,Corporate,18-10-2024
+C0394,Nisha Patel,customer394@example.com,9641394238,Kolkata,West Bengal,Corporate,07-10-2023
+C0395,Ananya Reddy,customer395@example.com,9274476883,Bengaluru,Karnataka,Corporate,25-10-2024
+C0396,Meera Sharma,customer396@example.com,9890937440,Chennai,Tamil Nadu,Premium,20-03-2025
+C0397,Arjun Patel,customer397@example.com,9756007396,Chennai,Tamil Nadu,Corporate,26-04-2025
+C0398,Rohan Verma,customer398@example.com,9530391423,Delhi,Delhi,New,09-07-2023
+C0399,Nisha Reddy,customer399@example.com,9366338529,Nagpur,Maharashtra,New,25-09-2023
+C0400,Diya Khan,customer400@example.com,9909340042,Delhi,Delhi,Premium,04-12-2023
